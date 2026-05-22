@@ -1,0 +1,65 @@
+*{
+    font-family: 'Lato', sans-serif;
+    text-align: center;
+    margin: auto;
+   
+}
+
+body{
+    background-color:bisque;
+}
+
+h1{
+    font-family: 'Elsie', serif;
+   color: #d1671b;
+}
+
+.fraseCorta{
+    font-family: 'Parisienne', cursive;
+    color: #6B4F46;
+}
+
+.postOne { 
+      box-sizing:border-box;
+      background-color: #ffe4e3;
+    text-align:center;
+    border: 10px solid  #f7bba1;
+    width: 800px;
+    height: 800px;
+    margin: 100 px ;
+    padding:50px;
+    border-radius:20px;
+
+}
+
+.postTwo { 
+    box-sizing:border-box;
+    background-color: #ffe4e3;
+    text-align:center;
+    border: 10px solid  #f7bba1;
+    border-radius:20px;
+    width: 800px;
+    height: 800px;
+      padding:50px;
+    margin: 100 px;
+    
+   
+    
+  
+
+}
+
+
+.imagenGalletas {
+    border: 10px solid  #d49377;
+    width: 300px;
+    height: 300px;
+    margin: 0 auto;
+
+
+}
+
+#footer{ font-family: 'Parisienne', cursive;
+    color: chocolate;
+
+}
